@@ -1,0 +1,71 @@
+settings:
+  enabled: true
+  debug: false
+  tick-interval: 20
+  only-natural-zombies: false
+
+scaling:
+  # Difficulty increases by real server uptime. Default: every 3 real days.
+  stage-length-minutes: 4320
+  max-stage: 8
+  # For testing, set stage-length-minutes to 20, restart, then change it back before launch.
+
+zombies:
+  base-follow-range: 32.0
+  base-speed: 0.25
+  base-damage: 3.0
+  base-health: 20.0
+  stage-follow-range-bonus: 2.0
+  stage-speed-bonus: 0.012
+  stage-damage-bonus: 0.35
+  stage-health-bonus: 3.0
+  target-check-range: 42.0
+  avoid-burning-in-day: true
+
+horde:
+  enabled: true
+  call-radius: 18.0
+  call-chance: 0.18
+
+leap:
+  enabled: true
+  chance: 0.10
+  min-distance: 4.0
+  max-distance: 12.0
+  horizontal-power: 0.45
+  vertical-power: 0.28
+
+breaking:
+  enabled: true
+  chance: 0.18
+  max-distance: 2.3
+  blocks:
+    - OAK_DOOR
+    - SPRUCE_DOOR
+    - BIRCH_DOOR
+    - JUNGLE_DOOR
+    - ACACIA_DOOR
+    - DARK_OAK_DOOR
+    - MANGROVE_DOOR
+    - CHERRY_DOOR
+    - BAMBOO_DOOR
+    - CRIMSON_DOOR
+    - WARPED_DOOR
+    - OAK_TRAPDOOR
+    - SPRUCE_TRAPDOOR
+    - BIRCH_TRAPDOOR
+    - JUNGLE_TRAPDOOR
+    - ACACIA_TRAPDOOR
+    - DARK_OAK_TRAPDOOR
+    - MANGROVE_TRAPDOOR
+    - CHERRY_TRAPDOOR
+    - BAMBOO_TRAPDOOR
+    - GLASS
+    - GLASS_PANE
+    - COBWEB
+
+variants:
+  enabled: true
+  sprinter-chance: 0.10
+  bruiser-chance: 0.08
+  scout-chance: 0.08

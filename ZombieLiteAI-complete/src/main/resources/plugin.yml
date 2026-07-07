@@ -1,0 +1,16 @@
+name: ZombieLiteAI
+version: ${project.version}
+main: com.universocraft.zombieliteai.ZombieLiteAIPlugin
+api-version: '1.21'
+author: UniversoCraft
+folia-supported: false
+description: Lightweight custom zombie AI for Paper survival servers.
+commands:
+  zombielite:
+    description: Manage ZombieLiteAI.
+    usage: /zombielite <reload|status|stage>
+    permission: zombielite.admin
+permissions:
+  zombielite.admin:
+    description: Allows using ZombieLiteAI admin commands.
+    default: op
